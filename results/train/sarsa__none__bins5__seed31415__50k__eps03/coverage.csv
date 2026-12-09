@@ -1,0 +1,2 @@
+run_id,env_steps,visited_states,visited_state_actions,state_coverage,state_action_coverage
+sarsa__none__bins5__seed31415__50k__eps03,50000,1417,3695,0.022672,0.01478

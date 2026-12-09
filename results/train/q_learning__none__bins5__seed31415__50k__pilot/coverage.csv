@@ -1,0 +1,2 @@
+run_id,env_steps,visited_states,visited_state_actions,state_coverage,state_action_coverage
+q_learning__none__bins5__seed31415__50k__pilot,50000,1507,3829,0.024112,0.015316

@@ -1,0 +1,8 @@
+# minimum versions; exact versions are frozen in requirements-lock.txt after the first successful install
+gymnasium[box2d]>=1.0
+stable-baselines3>=2.3
+numpy
+pandas
+matplotlib
+pyyaml
+pytest

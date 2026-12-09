@@ -1,0 +1,23 @@
+# environments / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# heavy artefacts: models are shared via the link in README, not via git
+models/*
+!models/.gitkeep
+*.zip
+*.npz
+
+# training logs per run are large; summaries/figures are tracked
+results/train/*
+!results/train/.gitkeep
+results/pilot/
+*.log
+videos/
+*.mp4
