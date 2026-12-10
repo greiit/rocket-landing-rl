@@ -1,0 +1,47 @@
+{
+  "run_id": "q_learning__none__bins3__seed2026__3m",
+  "algorithm": "q_learning",
+  "train_seed": 2026,
+  "train_wind": "none",
+  "bins": 3,
+  "requested_steps": 3000000,
+  "tag": null,
+  "checkpoint_interval": 50000,
+  "validation_seeds": [
+    30000,
+    30019
+  ],
+  "status": "complete",
+  "started_at": "2026-12-10T18:15:47",
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "gymnasium": "1.4.0",
+    "box2d-py": null,
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "PyYAML": "6.0.4"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+    "cpu_count": 16
+  },
+  "model_path": "models\\q_learning__none__bins3__seed2026__3m.npz",
+  "best_model_path": "models\\q_learning__none__bins3__seed2026__3m_best.npz",
+  "final_coverage": {
+    "visited_states": 821,
+    "visited_state_actions": 2932,
+    "state_coverage": 0.28155006858710563,
+    "state_action_coverage": 0.25137174211248287
+  },
+  "actual_env_steps": 3000000,
+  "episodes": 27080,
+  "train_seconds": 187.865,
+  "validation_seconds": 11.727,
+  "best_val_return": -27.452123803949245,
+  "best_val_step": 2700000,
+  "finished_at": "2026-12-10T18:19:07"
+}
