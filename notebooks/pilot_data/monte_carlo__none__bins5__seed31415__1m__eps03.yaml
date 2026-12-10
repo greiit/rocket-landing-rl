@@ -1,0 +1,39 @@
+algo: monte_carlo
+seed: 31415
+steps: 1000000
+wind: none
+params:
+  gamma: 0.99
+  epsilon_start: 1.0
+  epsilon_final: 0.05
+  decay_fraction: 0.3
+  bins: 5
+  alpha: 0.05
+discretization:
+  bins: 5
+  low:
+  - -1.0
+  - -0.2
+  - -2.0
+  - -2.0
+  - -1.0
+  - -2.0
+  high:
+  - 1.0
+  - 1.5
+  - 2.0
+  - 2.0
+  - 1.0
+  - 2.0
+  names:
+  - x
+  - y
+  - vx
+  - vy
+  - angle
+  - angular_velocity
+protocol:
+  checkpoint_interval: 50000
+  validation_seeds:
+  - 40000
+  - 40019
