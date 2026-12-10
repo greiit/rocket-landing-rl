@@ -15,20 +15,20 @@ protocol:
   training_seeds: [42, 123, 2026]        # optionally + [7, 99]
   smoke_steps: 2048
   pilot: {steps: 50000, seed: 31415, eval_seeds: [40000, 40019]}   # inclusive range
-  main_steps: 1000000                    # fall back to 500000 / 300000 for ALL algorithms if too slow
+  main_steps: 3000000                    # fall back to 500000 / 300000 for ALL algorithms if too slow
   checkpoint_interval: 50000
   validation_seeds: [30000, 30019]       # inclusive range, 20 episodes
   test_seeds: [10000, 10099]             # inclusive range, 100 episodes
   success_threshold_return: 200          # sample-efficiency threshold on mean validation return
 
 tabular:
-  discretization:        # normalised observation units; calibrate once with tools/calibrate_bins.py, then freeze
+  discretization:
     low:  [-1.0, -0.2, -2.0, -2.0, -1.0, -2.0]
     high: [ 1.0,  1.5,  2.0,  2.0,  1.0,  2.0]
-  common: {gamma: 0.99, epsilon_start: 1.0, epsilon_final: 0.05, decay_fraction: 0.8, bins: 5}
+  common: {gamma: 0.99, epsilon_start: 1.0, epsilon_final: 0.05, decay_fraction: 0.3, bins: 5}
   monte_carlo: {alpha: 0.05}
   sarsa:       {alpha: 0.1}
-  q_learning:  {alpha: 0.1}
+  q_learning:  {alpha: 0.05, decay_fraction: 0.8}
 
 dqn:                     # Participant B
   learning_rate: 0.0003

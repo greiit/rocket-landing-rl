@@ -1,0 +1,47 @@
+{
+  "run_id": "monte_carlo__none__bins5__seed2026__3m",
+  "algorithm": "monte_carlo",
+  "train_seed": 2026,
+  "train_wind": "none",
+  "bins": 5,
+  "requested_steps": 3000000,
+  "tag": null,
+  "checkpoint_interval": 50000,
+  "validation_seeds": [
+    30000,
+    30019
+  ],
+  "status": "complete",
+  "started_at": "2026-12-10T17:30:58",
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "gymnasium": "1.4.0",
+    "box2d-py": null,
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "PyYAML": "6.0.4"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+    "cpu_count": 16
+  },
+  "model_path": "models\\monte_carlo__none__bins5__seed2026__3m.npz",
+  "best_model_path": "models\\monte_carlo__none__bins5__seed2026__3m_best.npz",
+  "final_coverage": {
+    "visited_states": 4699,
+    "visited_state_actions": 15386,
+    "state_coverage": 0.075184,
+    "state_action_coverage": 0.061544
+  },
+  "actual_env_steps": 3000043,
+  "episodes": 34022,
+  "train_seconds": 181.03,
+  "validation_seconds": 6.377,
+  "best_val_return": -41.20855094781661,
+  "best_val_step": 2900058,
+  "finished_at": "2026-12-10T17:34:05"
+}
