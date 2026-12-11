@@ -1,0 +1,94 @@
+{
+  "algorithm": "dqn",
+  "code_version": "dqn_e4_v1",
+  "source_protocol": "5240fa73e1a4",
+  "source_model_hashes": {
+    "42_final": "9efb54751219774aa081e1c86576d5cf7f3544d733480e22085a38717e42212b",
+    "42_best": "4448bbfdcd4c2ec313795c55c2593af35ea19d426d53a63143ff7048640e3bc5",
+    "123_final": "d08120f71788f0bb2015d08416aa4cb455323bef1d6d8da534dd3e4a791319ec",
+    "123_best": "ada7fc43540d4463e04d48527a2009a1e934886334d63d432abd741e1f77d326",
+    "2026_final": "3b0fc7ade58ca616ecf1f9bae470d213ba31627294db2c50d4aca1fcd3a5eac8",
+    "2026_best": "9ff7e3bc12e827bdcbd33d213417d3f2e4500997967c1cde15effe74b9c1c9bc"
+  },
+  "winner": "C_zoo_light",
+  "params": {
+    "learning_rate": 0.00063,
+    "gamma": 0.99,
+    "buffer_size": 50000,
+    "learning_starts": 10000,
+    "batch_size": 128,
+    "train_freq": 4,
+    "gradient_steps": 1,
+    "target_update_interval": 250,
+    "exploration_initial_eps": 1.0,
+    "exploration_final_eps": 0.1,
+    "exploration_fraction": 0.12,
+    "net_arch": [
+      128,
+      128
+    ]
+  },
+  "requested_steps": 1000000,
+  "actual_steps": 1000000,
+  "train_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "validation_seeds": [
+    30000,
+    30001,
+    30002,
+    30003,
+    30004,
+    30005,
+    30006,
+    30007,
+    30008,
+    30009,
+    30010,
+    30011,
+    30012,
+    30013,
+    30014,
+    30015,
+    30016,
+    30017,
+    30018,
+    30019
+  ],
+  "validation_interval": 50000,
+  "wind_presets": {
+    "moderate": [
+      10.0,
+      1.0
+    ],
+    "none": [
+      0.0,
+      0.0
+    ],
+    "strong": [
+      15.0,
+      1.5
+    ],
+    "weak": [
+      5.0,
+      0.5
+    ]
+  },
+  "train_wind": "moderate",
+  "max_steps": 1000,
+  "classifier": "repository_outcome_v1",
+  "versions": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "Box2D": "2.3.10",
+    "pygame": null
+  }
+}

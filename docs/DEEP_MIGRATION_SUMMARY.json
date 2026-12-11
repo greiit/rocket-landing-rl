@@ -1,0 +1,18 @@
+{
+  "completed_main_runs": 12,
+  "completed_pilot_runs": 6,
+  "counts": {
+    "dqn": {
+      "none": 3,
+      "moderate": 3
+    },
+    "ppo": {
+      "none": 3,
+      "moderate": 3
+    }
+  },
+  "legacy_eval_rows": 5600,
+  "matching_e4_eval_rows": 9600,
+  "common_csv_untouched": true,
+  "training_performed": false
+}
