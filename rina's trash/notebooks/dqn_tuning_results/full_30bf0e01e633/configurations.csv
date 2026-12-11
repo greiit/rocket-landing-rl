@@ -1,8 +1,0 @@
-configuration,learning_rate,gamma,buffer_size,learning_starts,batch_size,train_freq,gradient_steps,target_update_interval,exploration_initial_eps,exploration_final_eps,exploration_fraction,net_arch
-A_original,0.0003,0.99,100000,10000,64,4,1,1000,1.0,0.05,0.3,"[64, 64]"
-B_lower_lr,0.0001,0.99,100000,10000,64,4,1,1000,1.0,0.05,0.3,"[64, 64]"
-C_batch128,0.0003,0.99,100000,10000,128,4,1,1000,1.0,0.05,0.3,"[64, 64]"
-D_exploration50,0.0003,0.99,100000,10000,64,4,1,1000,1.0,0.05,0.5,"[64, 64]"
-E_network128,0.0003,0.99,100000,10000,64,4,1,1000,1.0,0.05,0.3,"[128, 128]"
-F_rl_zoo,0.00063,0.99,50000,0,128,4,-1,250,1.0,0.1,0.12,"[256, 256]"
-G_hulme_inspired,0.001,0.99,100000,10000,64,4,1,1000,1.0,0.05,0.8333333333333334,"[128, 128]"

@@ -1,7 +1,0 @@
-algorithm,train_wind,checkpoint,eval_wind,outcome,train_seed,eval_seed,reward,steps,recorded_reward
-ppo,moderate,final,none,success,42,60003,241.8602855914105,236,241.8602855914105
-ppo,moderate,final,none,crash,42,60024,9.992108860597085,156,9.992108860597085
-ppo,moderate,final,moderate,success,42,60004,257.1261903848158,292,257.1261903848158
-ppo,moderate,final,moderate,crash,42,60002,4.659137912659446,121,4.659137912659446
-ppo,moderate,final,strong,success,42,60005,298.1601642854936,178,298.1601642854936
-ppo,moderate,final,strong,crash,42,60001,-80.60182372725353,104,-80.60182372725353

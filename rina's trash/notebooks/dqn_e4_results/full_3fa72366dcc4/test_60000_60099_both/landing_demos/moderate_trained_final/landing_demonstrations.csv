@@ -1,7 +1,0 @@
-algorithm,train_wind,checkpoint,eval_wind,outcome,train_seed,eval_seed,reward,steps,recorded_reward
-dqn,moderate,final,none,success,42,60000,236.9810604377248,374,236.9810604377248
-dqn,moderate,final,none,crash,123,60002,68.85942869987278,157,68.85942869987278
-dqn,moderate,final,moderate,success,42,60003,242.6141829915852,220,242.6141829915852
-dqn,moderate,final,moderate,crash,42,60010,-13.584772736907198,161,-13.584772736907198
-dqn,moderate,final,strong,success,42,60004,215.49753908240288,511,215.49753908240288
-dqn,moderate,final,strong,crash,42,60001,-4.5037492047951275,213,-4.5037492047951275
