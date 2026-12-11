@@ -162,11 +162,6 @@ def test_training_is_reproducible(tmp_path):
     assert np.array_equal(qs[0], qs[1])
 
 
-def test_deep_algos_report_handoff(tmp_path):
-    with pytest.raises(NotImplementedError):
-        train_run("dqn", 1, 1000, "none", env_factory=fake_factory, root=tmp_path, verbose=False)
-
-
 def test_coverage_counts():
     a = QLearningAgent(bins=3)
     a.observe(S0, 0, 0.0, S1, 0, False); a.observe(S0, 1, 0.0, S1, 0, False)

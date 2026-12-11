@@ -1,0 +1,16 @@
+run_id,algorithm,stage,last5_return,last5_success,best_return
+monte_carlo__none__bins5__seed31415__1m__pilot,monte_carlo,Default,-70.75894201262203,0.0,-47.18526994630697
+q_learning__none__bins5__seed31415__1m__pilot,q_learning,Default,-6.935582418606747,6.0,75.22506456188626
+sarsa__none__bins5__seed31415__1m__pilot,sarsa,Default,-14.43447666466507,12.0,24.93010855600276
+sarsa__none__bins5__seed31415__1m__eps03,sarsa,A: epsilon,4.323919593344475,12.0,71.99641339603643
+q_learning__none__bins5__seed31415__1m__eps03,q_learning,A: epsilon,-16.284781555538515,0.0,46.437628458180576
+monte_carlo__none__bins5__seed31415__1m__eps03,monte_carlo,A: epsilon,-65.2131262507993,0.0,-55.52563562894365
+monte_carlo__none__bins5__seed31415__1m__alpha02,monte_carlo,B: alpha,-71.03502674203239,0.0,-51.6772643829074
+sarsa__none__bins5__seed31415__1m__alpha05,sarsa,B: alpha,12.263355414509492,1.0,112.62597635595799
+q_learning__none__bins5__seed31415__1m__alpha05,q_learning,B: alpha,1.2998832395950273,6.0,62.37971721919489
+monte_carlo__none__bins5__seed31415__1m__ranges,monte_carlo,C: ranges,-50.212444224396954,0.0,-36.70261117348749
+q_learning__none__bins5__seed31415__1m__ranges,q_learning,C: ranges,-54.8480642303993,0.0,30.185103969566796
+sarsa__none__bins5__seed31415__1m__ranges,sarsa,C: ranges,-184.03286995430088,3.0,-78.64273095376558
+monte_carlo__none__bins5__seed31415__3m__budget3m,monte_carlo,D: 3M,-92.46371595089076,0.0,-39.12786780540239
+q_learning__none__bins5__seed31415__3m__budget3m,q_learning,D: 3M,57.40732170386633,8.0,95.0126875055782
+sarsa__none__bins5__seed31415__3m__budget3m,sarsa,D: 3M,46.9842755532127,7.0,115.7392261251247
