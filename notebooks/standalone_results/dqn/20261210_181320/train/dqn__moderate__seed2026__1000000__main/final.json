@@ -1,0 +1,9 @@
+{
+  "extra": {
+    "run_id": "dqn__moderate__seed2026__1000000__main",
+    "train_seed": 2026,
+    "train_wind": "moderate",
+    "checkpoint": "final",
+    "actual_env_steps": 1000000
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "extra": {
+    "run_id": "ppo__none__seed42__2048__smoke__best",
+    "train_seed": 42,
+    "train_wind": "none",
+    "checkpoint": "best",
+    "actual_env_steps": 2048
+  }
+}

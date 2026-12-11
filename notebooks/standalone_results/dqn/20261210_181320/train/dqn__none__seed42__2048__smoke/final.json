@@ -1,0 +1,9 @@
+{
+  "extra": {
+    "run_id": "dqn__none__seed42__2048__smoke",
+    "train_seed": 42,
+    "train_wind": "none",
+    "checkpoint": "final",
+    "actual_env_steps": 2048
+  }
+}

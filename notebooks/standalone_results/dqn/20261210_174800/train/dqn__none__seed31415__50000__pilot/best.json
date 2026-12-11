@@ -1,0 +1,9 @@
+{
+  "extra": {
+    "run_id": "dqn__none__seed31415__50000__pilot__best",
+    "train_seed": 31415,
+    "train_wind": "none",
+    "checkpoint": "best",
+    "actual_env_steps": 50000
+  }
+}
