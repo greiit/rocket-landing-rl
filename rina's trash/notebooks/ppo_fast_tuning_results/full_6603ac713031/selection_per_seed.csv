@@ -1,7 +1,0 @@
-configuration,train_seed,checkpoint,eval_wind,mean_return,success_rate,crash_rate,timeout_rate,out_of_bounds_rate,other_rate,mean_length,main_engine_steps,side_engine_steps
-A_original,31415,best,none,252.0527494756153,75.0,0.0,5.0,0.0,20.0,323.7,119.8,134.35
-A_original,31415,final,none,252.0527494756153,75.0,0.0,5.0,0.0,20.0,323.7,119.8,134.35
-B_entropy0,31415,best,none,132.47774803713568,50.0,25.0,0.0,0.0,25.0,548.75,277.3,178.8
-B_entropy0,31415,final,none,108.7128733582905,35.0,15.0,20.0,0.0,30.0,709.75,344.0,288.1
-C_zoo_1env,31415,best,none,86.79861172752473,25.0,30.0,10.0,0.0,35.0,572.6,271.95,222.1
-C_zoo_1env,31415,final,none,86.79861172752473,25.0,30.0,10.0,0.0,35.0,572.6,271.95,222.1

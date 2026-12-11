@@ -1,3 +1,0 @@
-configuration,train_seed,actual_env_steps,gradient_updates,episodes,best_val_step,best_val_return,train_seconds
-A_original,31415,300000,72500,753,200000,137.41961715144996,250.14736630000698
-A_original,27182,300000,72500,762,300000,118.84917907963936,525.1430714000016

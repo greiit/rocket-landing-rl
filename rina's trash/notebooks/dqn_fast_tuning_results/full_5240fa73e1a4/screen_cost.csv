@@ -1,4 +1,0 @@
-configuration,train_seconds,gradient_updates
-A_original,347.94820439998875,72500.0
-B_higher_lr,509.5754458999727,72500.0
-C_zoo_light,353.91083310001704,72500.0
