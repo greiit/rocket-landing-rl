@@ -1,9 +1,0 @@
-{
-  "extra": {
-    "run_id": "ppo__none__seed2026__1000000__main",
-    "train_seed": 2026,
-    "train_wind": "none",
-    "checkpoint": "final",
-    "actual_env_steps": 1000448
-  }
-}
