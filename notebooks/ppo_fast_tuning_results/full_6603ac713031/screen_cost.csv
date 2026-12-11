@@ -1,0 +1,4 @@
+configuration,train_seconds,optimizer_steps
+A_original,533.6085302000138,46880.0
+B_entropy0,385.7633661,46880.0
+C_zoo_1env,294.79674449999584,18752.0

@@ -1,0 +1,91 @@
+{
+  "source_protocol": "6603ac713031",
+  "source_model_hashes": {
+    "42_final": "9b3309294eade3eb1feb9caf133ec58d8117fdd82245b6d8fe473ed5ccba545a",
+    "42_best": "eb1c46f5b06647c2ed9e14a08331b541ca3579a3d93a944f6d21680f200ef97c",
+    "123_final": "371bd9a1677f2f71d694cac651a0a791d12c9b08a2be86458edb415354a4fa75",
+    "123_best": "947df7b772a39e0e3101c232eb36b8fc1660e1a57d09db25afa18d832f7c8f9a",
+    "2026_final": "b1d59ea3db404529f9de128e83ee8ba23743e7c260183eec988742af2f56e46c",
+    "2026_best": "d645373874470dc48927e239c3306159576354c2023979aeb63c75fb220c9ab1"
+  },
+  "winner": "A_original",
+  "params": {
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_steps": 1024,
+    "batch_size": 64,
+    "n_epochs": 10,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "net_arch": [
+      64,
+      64
+    ]
+  },
+  "requested_steps": 1000000,
+  "actual_steps": 1000448,
+  "train_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "validation_seeds": [
+    30000,
+    30001,
+    30002,
+    30003,
+    30004,
+    30005,
+    30006,
+    30007,
+    30008,
+    30009,
+    30010,
+    30011,
+    30012,
+    30013,
+    30014,
+    30015,
+    30016,
+    30017,
+    30018,
+    30019
+  ],
+  "validation_interval": 50000,
+  "wind_presets": {
+    "moderate": [
+      10.0,
+      1.0
+    ],
+    "none": [
+      0.0,
+      0.0
+    ],
+    "strong": [
+      15.0,
+      1.5
+    ],
+    "weak": [
+      5.0,
+      0.5
+    ]
+  },
+  "train_wind": "moderate",
+  "max_steps": 1000,
+  "classifier": "repository_outcome_v1",
+  "versions": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "Box2D": "2.3.10",
+    "pygame": null
+  }
+}
