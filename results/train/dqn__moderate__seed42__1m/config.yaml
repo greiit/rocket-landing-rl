@@ -1,0 +1,46 @@
+algo: dqn
+seed: 42
+steps: 1000000
+wind: moderate
+dqn:
+  learning_rate: 0.00063
+  gamma: 0.99
+  buffer_size: 50000
+  learning_starts: 10000
+  batch_size: 128
+  train_freq: 4
+  gradient_steps: 1
+  target_update_interval: 250
+  exploration_initial_eps: 1.0
+  exploration_final_eps: 0.1
+  exploration_fraction: 0.12
+  net_arch:
+  - 128
+  - 128
+protocol:
+  checkpoint_interval: 50000
+  validation_seeds:
+  - 30000
+  - 30001
+  - 30002
+  - 30003
+  - 30004
+  - 30005
+  - 30006
+  - 30007
+  - 30008
+  - 30009
+  - 30010
+  - 30011
+  - 30012
+  - 30013
+  - 30014
+  - 30015
+  - 30016
+  - 30017
+  - 30018
+  - 30019
+  actual_env_steps: 1000000
+source_configuration: C_zoo_light
+validation_classifier: repository_outcome_v1
+source: notebooks/dqn_e4_results/full_3fa72366dcc4/moderate/C_zoo_light__seed42

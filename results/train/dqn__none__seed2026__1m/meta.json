@@ -1,0 +1,102 @@
+{
+  "status": "complete",
+  "config": {
+    "configuration": "C_zoo_light",
+    "train_seed": 2026,
+    "steps": 1000000,
+    "validation_interval": 50000,
+    "validation_seeds": [
+      30000,
+      30001,
+      30002,
+      30003,
+      30004,
+      30005,
+      30006,
+      30007,
+      30008,
+      30009,
+      30010,
+      30011,
+      30012,
+      30013,
+      30014,
+      30015,
+      30016,
+      30017,
+      30018,
+      30019
+    ],
+    "train_wind": "none",
+    "params": {
+      "learning_rate": 0.00063,
+      "gamma": 0.99,
+      "buffer_size": 50000,
+      "learning_starts": 10000,
+      "batch_size": 128,
+      "train_freq": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 250,
+      "exploration_initial_eps": 1.0,
+      "exploration_final_eps": 0.1,
+      "exploration_fraction": 0.12,
+      "net_arch": [
+        128,
+        128
+      ]
+    },
+    "versions": {
+      "python": "3.12.10",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "gymnasium": "1.4.0",
+      "stable-baselines3": "2.9.2",
+      "torch": "2.15.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "matplotlib": "3.11.2",
+      "Box2D": "2.3.10",
+      "pygame": null
+    }
+  },
+  "actual_env_steps": 1000000,
+  "gradient_updates": 247500,
+  "episodes": 3396,
+  "best_val_step": 550000,
+  "best_val_return": 268.08545987962896,
+  "train_seconds": 12292.960505199968,
+  "validation_seconds": 21587.35784800003,
+  "run_id": "dqn__none__seed2026__1m",
+  "algorithm": "dqn",
+  "train_seed": 2026,
+  "train_wind": "none",
+  "bins": null,
+  "requested_steps": 1000000,
+  "tag": null,
+  "checkpoint_interval": 50000,
+  "validation_seeds": [
+    30000,
+    30019
+  ],
+  "versions": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "Box2D": "2.3.10",
+    "pygame": null
+  },
+  "model_path": "models/dqn__none__seed2026__1m.zip",
+  "best_model_path": "models/dqn__none__seed2026__1m_best.zip",
+  "source_path": "notebooks/dqn_fast_tuning_results/full_5240fa73e1a4/confirm/C_zoo_light__seed2026",
+  "checkpoint_sha256": {
+    "final": "3b0fc7ade58ca616ecf1f9bae470d213ba31627294db2c50d4aca1fcd3a5eac8",
+    "best": "9ff7e3bc12e827bdcbd33d213417d3f2e4500997967c1cde15effe74b9c1c9bc"
+  },
+  "validation_classifier": "notebook_world_coordinate_pad_check",
+  "configuration": "C_zoo_light",
+  "migration_note": "Imported completed run; elapsed_seconds per episode was not recorded, left blank. Original metadata preserved."
+}
